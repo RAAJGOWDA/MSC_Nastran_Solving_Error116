@@ -1,1 +1,1 @@
-# MSC_Nastran_Solving_Error116
+Verify the load step (Subcase) definitions and bulk data-LOAD card in the MSC Nastran input file, identify any syntax or referencing errors, and correct the file.
